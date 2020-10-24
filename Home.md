@@ -1,3 +1,3 @@
 Welcome to the golang-pokemon-api wiki!
 
-![](https://drive.google.com/drive/folders/1BGSR8RcNss7_0K0jJ5fZxDPO9hxKYLxz/Screenshot(37).png)
+https://ep01.epimg.net/elpais/imagenes/2019/10/30/album/1572424649_614672_1572453030_noticia_normal.jpg
